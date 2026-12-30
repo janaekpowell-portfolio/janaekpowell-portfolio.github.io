@@ -1,0 +1,13 @@
+month,payer,claims,denied_claims,billed_usd,collected_usd
+Jan,Commercial,124,8,148500,113400
+Jan,Medicare,91,5,96600,77100
+Feb,Commercial,132,9,155300,120400
+Feb,Medicare,105,7,101200,81600
+Mar,Commercial,145,7,170600,138200
+Mar,Medicare,117,6,115800,95900
+Apr,Commercial,158,7,185500,153300
+Apr,Medicare,122,5,124000,102200
+May,Commercial,163,6,196100,167700
+May,Medicare,131,5,134500,114600
+Jun,Commercial,176,6,213800,186200
+Jun,Medicare,140,4,145200,126500
